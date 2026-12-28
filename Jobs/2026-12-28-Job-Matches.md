@@ -2,100 +2,95 @@
 date: 2026-12-28
 type: job-matches
 source: jobicy
-matches: 41
+matches: 80
 tags:
   - jobs
 ---
 
 # Job matches 2026-12-28
 
-🧰 41 new job match(es) — 2026-12-28
+80 current matches (also in Miniflux → Jobs → Job Matches).
 
-1. Senior Security Engineer, Threat Intelligence (Cyber – Threat Hunting) — CoreWeave · USA · $182k–$242k /yr · [SOC/Sec-Eng]
-   https://jobicy.com/jobs/170998-senior-security-engineer-threat-intelligence-cyber-threat-hunting-2
-2. Security Engineer, Product Security — Baseten · USA · $200k–$300k /yr · [SOC/Sec-Eng]
-   https://jobicy.com/jobs/170995-security-engineer-product-security-2
-3. Security Engineer, Infrastructure Security — Baseten · USA · $200k–$300k /yr · [SOC/Sec-Eng]
-   https://jobicy.com/jobs/170988-security-engineer-infrastructure-security-2
-4. Staff Application Security Engineer — Temporal Technologies · USA, Canada · $220k–$288k /yr · [SOC/Sec-Eng]
-   https://jobicy.com/jobs/170871-staff-application-security-engineer-3
-5. Senior Security Engineer – AppSec — Rain · USA · $200k–$260k /yr · [SOC/Sec-Eng]
-   https://jobicy.com/jobs/170285-senior-security-engineer-appsec
-6. Sr. Application Security Engineer — Prosper · USA · $190k–$220k /yr · [SOC/Sec-Eng]
-   https://jobicy.com/jobs/172396-sr-application-security-engineer-3
-7. Senior Cloud Security Engineer — Wellth · USA · $160k–$215k /yr · [SOC/Sec-Eng]
-   https://jobicy.com/jobs/171805-senior-cloud-security-engineer-3
-8. Senior Cloud Security Engineer — BetterHelp · USA · $180k–$210k /yr · [SOC/Sec-Eng]
-   https://jobicy.com/jobs/171200-senior-cloud-security-engineer-2
-9. Security Engineer (Detection & Response) — Headway.co · USA · $182k–$204k /yr · [SOC/Sec-Eng]
-   https://jobicy.com/jobs/170175-security-engineer-detection-response-2
-10. Senior Security Engineer, Application Security — Flex · USA · $130k–$190k /yr · [SOC/Sec-Eng]
-   https://jobicy.com/jobs/169897-senior-security-engineer-application-security-2
-11. Staff Product Security Engineer (Security) — Phantom · UK, USA, Canada · comp not posted · [SOC/Sec-Eng]  ⚠ comp not posted
-   https://jobicy.com/jobs/171985-staff-product-security-engineer-security-2
-12. Cybersecurity Engineer — dscout · USA · comp not posted · [SOC/Sec-Eng]  ⚠ comp not posted
-   https://jobicy.com/jobs/171588-cybersecurity-engineer-3
-13. Staff Security Engineer – SecOps & Threats — 6sense · USA · $26k–$231k /yr · [SOC/Sec-Eng]
-   https://jobicy.com/jobs/163670-staff-security-engineer-secops-threats
-14. Autonomous Systems Security Engineer — Anthropic · USA · $320k–$405k /yr · [SOC/Sec-Eng]
-   https://jobicy.com/jobs/172189-autonomous-systems-security-engineer
-15. Security Engineer — Figma · USA · $153k–$376k /yr · [SOC/Sec-Eng]
-   https://jobicy.com/jobs/151026-security-engineer
-16. Staff Security Engineer — OpenSea · USA, Europe · $200k–$295k /yr · [SOC/Sec-Eng]
-   https://jobicy.com/jobs/171570-staff-security-engineer-6
-17. Enterprise Solution Engineer (Pre-Sales) — Zip · USA · $180k–$265k /yr · [Sales/Sys-Eng]
-   https://jobicy.com/jobs/171020-enterprise-solution-engineer-pre-sales-2
-18. Senior Security Engineer — Rain · USA · $200k–$260k /yr · [SOC/Sec-Eng]
-   https://jobicy.com/jobs/170289-senior-security-engineer-8
-19. Senior Security Architect (FedRAMP) — Fastly · USA · $181k–$217k /yr · [Sec-Arch]
-   https://jobicy.com/jobs/170981-senior-security-architect-fedramp
-20. Senior Threat Intelligence Specialist II (Protective Security) — CoreWeave · USA · $157k–$210k /yr · [SOC/Sec-Eng]
-   https://jobicy.com/jobs/172029-senior-threat-intelligence-specialist-ii-protective-security-2
-21. Security Engineer — Roboflow · USA, Europe · $165k–$200k /yr · [SOC/Sec-Eng]
-   https://jobicy.com/jobs/153639-security-engineer-2
-22. Senior Security Engineer, IT Security — Flex · USA · $130k–$190k /yr · [SOC/Sec-Eng]
-   https://jobicy.com/jobs/171618-senior-security-engineer-it-security
-23. Security Architect — Orion Innovation · USA · comp not posted · [Sec-Arch]  ⚠ comp not posted
-   https://jobicy.com/jobs/170908-security-architect-2
-24. GSI Partner Sales Engineer – AMER — Chainguard · USA · $237k–$275k /yr · [Sales/Sys-Eng]
-   https://jobicy.com/jobs/171397-gsi-partner-sales-engineer-amer
-25. Staff Business Systems Engineer – Tax Technology — CoreWeave · USA · $188k–$275k /yr · [Sales/Sys-Eng]
-   https://jobicy.com/jobs/172037-staff-business-systems-engineer-tax-technology-2
-26. Senior Field Engineer — Teleport · USA · $173k–$235k /yr · [Sales/Sys-Eng]
-   https://jobicy.com/jobs/171444-senior-field-engineer
-27. Solutions Engineer — Neo4j · USA · $200k–$225k /yr · [Sales/Sys-Eng]
-   https://jobicy.com/jobs/172133-solutions-engineer-10
-28. Senior Sales Engineer – Majors (West) — Datadog · USA · $149k–$198k /yr · [Sales/Sys-Eng]
-   https://jobicy.com/jobs/163210-senior-sales-engineer-majors-west
-29. Insight Channel Sales Engineer — Commvault · USA · $93k–$185k /yr · [Sales/Sys-Eng]
-   https://jobicy.com/jobs/171840-insight-channel-sales-engineer
-30. Lead Sales Engineer — StackAdapt · USA · $129k–$178k /yr · [Sales/Sys-Eng]
-   https://jobicy.com/jobs/171469-lead-sales-engineer
-31. Sales Engineer — Instacart · USA · $140k–$177k /yr · [Sales/Sys-Eng]
-   https://jobicy.com/jobs/172288-sales-engineer-11
-32. Channel Sales Engineer II — Huntress · USA · $165k–$175k /yr · [Sales/Sys-Eng]
-   https://jobicy.com/jobs/172424-channel-sales-engineer-ii
-33. Senior Sales Engineer, Financial Services — ExtraHop · USA · $150k–$165k /yr · [Sales/Sys-Eng]
-   https://jobicy.com/jobs/171158-senior-sales-engineer-financial-services-2
-34. Senior Solutions Engineer — Sumo Logic · USA · $136k–$160k /yr · [Sales/Sys-Eng]
-   https://jobicy.com/jobs/171467-senior-solutions-engineer-4
-35. Cybersecurity Sales Engineer — Cyware · USA · comp not posted · [Sales/Sys-Eng]  ⚠ comp not posted
-   https://jobicy.com/jobs/171145-cybersecurity-sales-engineer
-36. Sales Engineer, Strategic/Key Accounts — Sonatype · USA · comp not posted · [Sales/Sys-Eng]  ⚠ comp not posted
-   https://jobicy.com/jobs/170996-sales-engineer-strategic-key-accounts
-37. Associate Sales Engineer — Sonatype · USA · comp not posted · [Sales/Sys-Eng]  ⚠ comp not posted
-   https://jobicy.com/jobs/170990-associate-sales-engineer
-38. Solutions Engineer — infisical · USA · comp not posted · [Sales/Sys-Eng]  ⚠ comp not posted
-   https://jobicy.com/jobs/171812-solutions-engineer-9
-39. MLOps Field Engineer — Canonical · USA, APAC, Canada, EMEA, LATAM · comp not posted · [Sales/Sys-Eng]  ⚠ comp not posted
-   https://jobicy.com/jobs/171516-mlops-field-engineer
-40. Forward Deployed Engineer, Payments — Polygon Labs · USA · comp not posted · [Sales/Sys-Eng]  ⚠ comp not posted
-   https://jobicy.com/jobs/171138-forward-deployed-engineer-payments
-
-…and 1 more.
-
-filters: US · Full-time · $150k+ base · no Forescout/fed-civilian/management · lane-matched
-(comp-not-posted / comp-unclear kept and flagged, not dropped)
+1. [Senior Security Engineer, Threat Intelligence (Cyber – Threat Hunting)](https://jobicy.com/jobs/170998-senior-security-engineer-threat-intelligence-cyber-threat-hunting-2) — CoreWeave · USA · $182k–$242k/yr · [SOC/Sec-Eng]
+2. [Security Engineer, Infrastructure Security](https://jobicy.com/jobs/151778-security-engineer-infrastructure-security) — OpenAI · USA · $230k–$385k/yr · [SOC/Sec-Eng]
+3. [Principal Product Security Engineer](https://jobicy.com/jobs/164802-principal-product-security-engineer-2) — Cribl · USA · $265k–$320k/yr · [SOC/Sec-Eng]
+4. [Security Engineer, Product Security](https://jobicy.com/jobs/170995-security-engineer-product-security-2) — Baseten · USA · $200k–$300k/yr · [SOC/Sec-Eng]
+5. [Security Engineer, Infrastructure Security](https://jobicy.com/jobs/170988-security-engineer-infrastructure-security-2) — Baseten · USA · $200k–$300k/yr · [SOC/Sec-Eng]
+6. [Staff Application Security Engineer](https://jobicy.com/jobs/170871-staff-application-security-engineer-3) — Temporal Technologies · USA, Canada · $220k–$288k/yr · [SOC/Sec-Eng]
+7. [Staff Security Engineer, Security Incident Response](https://jobicy.com/jobs/160301-staff-security-engineer-security-incident-response) — 1Password · USA, Canada · $192k–$278k/yr · [SOC/Sec-Eng]
+8. [Staff Security Engineer, Security Operations](https://jobicy.com/jobs/159659-staff-security-engineer-security-operations) — Goodleap · USA · $167k–$265k/yr · [SOC/Sec-Eng]
+9. [Senior Security Engineer – AppSec](https://jobicy.com/jobs/170285-senior-security-engineer-appsec) — Rain · USA · $200k–$260k/yr · [SOC/Sec-Eng]
+10. [Application Security Engineer, Generative AI](https://jobicy.com/jobs/158817-application-security-engineer-generative-ai) — Liftoff · USA, Canada · $184k–$250k/yr · [SOC/Sec-Eng]
+11. [Staff Application Security Engineer](https://jobicy.com/jobs/152657-staff-application-security-engineer) — Upside · USA · $235k–$245k/yr · [SOC/Sec-Eng]
+12. [Application Security Engineer](https://jobicy.com/jobs/166195-application-security-engineer-3) — VGS · USA, Canada · $175k–$230k/yr · [SOC/Sec-Eng]
+13. [Senior Application Security Engineer](https://jobicy.com/jobs/164672-senior-application-security-engineer-5) — RevenueCat · USA, Canada, EMEA, LATAM · $230k–$230k/yr · [SOC/Sec-Eng]
+14. [Sr. Application Security Engineer](https://jobicy.com/jobs/172396-sr-application-security-engineer-3) — Prosper · USA · $190k–$220k/yr · [SOC/Sec-Eng]
+15. [Senior Cloud Security Engineer](https://jobicy.com/jobs/171805-senior-cloud-security-engineer-3) — Wellth · USA · $160k–$215k/yr · [SOC/Sec-Eng]
+16. [Senior Cloud Security Engineer](https://jobicy.com/jobs/171200-senior-cloud-security-engineer-2) — BetterHelp · USA · $180k–$210k/yr · [SOC/Sec-Eng]
+17. [Senior Security Engineer, Infrastructure Security](https://jobicy.com/jobs/160313-senior-security-engineer-infrastructure-security) — ClickUp · USA · $160k–$210k/yr · [SOC/Sec-Eng]
+18. [Security Engineer (Detection & Response)](https://jobicy.com/jobs/170175-security-engineer-detection-response-2) — Headway.co · USA · $182k–$204k/yr · [SOC/Sec-Eng]
+19. [Senior Security Engineer, Application Security](https://jobicy.com/jobs/169897-senior-security-engineer-application-security-2) — Flex · USA · $130k–$190k/yr · [SOC/Sec-Eng]
+20. [Security Engineer – Detection and Response](https://jobicy.com/jobs/158384-security-engineer-detection-and-response-2) — Spotify · USA · $132k–$189k/yr · [SOC/Sec-Eng]
+21. [Product Security Engineer](https://jobicy.com/jobs/152175-product-security-engineer) — YipitData · USA · $180k–$180k/yr · [SOC/Sec-Eng]
+22. [AI Security Engineer, Detection and Response](https://jobicy.com/jobs/161250-ai-security-engineer-detection-and-response) — ŌURA · USA · $127k–$178k/yr · [SOC/Sec-Eng]
+23. [Sr. Application Security Engineer](https://jobicy.com/jobs/159371-sr-application-security-engineer) — hims & hers · USA · $135k–$165k/yr · [SOC/Sec-Eng]
+24. [Staff Product Security Engineer (Security)](https://jobicy.com/jobs/171985-staff-product-security-engineer-security-2) — Phantom · UK, USA, Canada · comp not posted · [SOC/Sec-Eng]  ⚠ comp not posted
+25. [Cybersecurity Engineer](https://jobicy.com/jobs/171588-cybersecurity-engineer-3) — dscout · USA · comp not posted · [SOC/Sec-Eng]  ⚠ comp not posted
+26. [Application Security Engineer — Secure Mission Systems](https://jobicy.com/jobs/161922-application-security-engineer-secure-mission-systems) — Rackner · USA · comp not posted · [SOC/Sec-Eng]  ⚠ comp not posted
+27. [Security Engineer – Product Security](https://jobicy.com/jobs/159248-security-engineer-product-security) — Spotify · USA, Canada · comp not posted · [SOC/Sec-Eng]  ⚠ comp not posted
+28. [AI Application Security Engineer](https://jobicy.com/jobs/158889-ai-application-security-engineer) — Brain Co. · UK, USA · comp not posted · [SOC/Sec-Eng]  ⚠ comp not posted
+29. [Autonomous Systems Security Engineer](https://jobicy.com/jobs/172189-autonomous-systems-security-engineer) — Anthropic · USA · $320k–$405k/yr · [SOC/Sec-Eng]
+30. [Software Engineer, Infrastructure Security](https://jobicy.com/jobs/152102-software-engineer-infrastructure-security) — OpenAI · USA · $230k–$385k/yr · [SOC/Sec-Eng]
+31. [Security Engineer, Agent Security](https://jobicy.com/jobs/151775-security-engineer-agent-security) — OpenAI · USA · $234k–$385k/yr · [SOC/Sec-Eng]
+32. [Security Engineer](https://jobicy.com/jobs/151026-security-engineer) — Figma · USA · $153k–$376k/yr · [SOC/Sec-Eng]
+33. [Security Engineer, Cloud](https://jobicy.com/jobs/152929-security-engineer-cloud) — Vercel · USA · $208k–$312k/yr · [SOC/Sec-Eng]
+34. [Security Software Engineer, Detection & Response](https://jobicy.com/jobs/168140-security-software-engineer-detection-response) — Vercel · UK, USA, Canada · $208k–$312k/yr · [SOC/Sec-Eng]
+35. [Staff Security Engineer](https://jobicy.com/jobs/171570-staff-security-engineer-6) — OpenSea · USA, Europe · $200k–$295k/yr · [SOC/Sec-Eng]
+36. [AppSec Sales Engineer](https://jobicy.com/jobs/154961-appsec-sales-engineer) — Harness · USA · $220k–$290k/yr · [SOC/Sec-Eng/Sales/Sys-Eng]
+37. [Senior Security Engineer (Infrastructure)](https://jobicy.com/jobs/169433-senior-security-engineer-infrastructure) — Headway.co · USA · $222k–$265k/yr · [SOC/Sec-Eng]
+38. [Enterprise Solution Engineer (Pre-Sales)](https://jobicy.com/jobs/171020-enterprise-solution-engineer-pre-sales-2) — Zip · USA · $180k–$265k/yr · [Sales/Sys-Eng]
+39. [Senior Security Engineer](https://jobicy.com/jobs/170289-senior-security-engineer-8) — Rain · USA · $200k–$260k/yr · [SOC/Sec-Eng]
+40. [Staff Software Engineer – Product Security](https://jobicy.com/jobs/152250-staff-software-engineer-product-security) — Maven Clinic · USA · $221k–$260k/yr · [SOC/Sec-Eng]
+41. [Lead Security Engineer](https://jobicy.com/jobs/168205-lead-security-engineer) — Future PLC · USA · $200k–$250k/yr · [SOC/Sec-Eng]
+42. [Senior Staff Security Engineer](https://jobicy.com/jobs/168217-senior-staff-security-engineer) — FanDuel · USA · $196k–$245k/yr · [SOC/Sec-Eng]
+43. [Security Engineer](https://jobicy.com/jobs/161597-security-engineer-7) — Latent · USA · $200k–$240k/yr · [SOC/Sec-Eng]
+44. [Staff Security Engineer – SecOps & Threats](https://jobicy.com/jobs/163670-staff-security-engineer-secops-threats) — 6sense · USA · $26k–$231k/yr · [SOC/Sec-Eng]
+45. [Senior Security Engineer, Identity and Access Management](https://jobicy.com/jobs/154842-senior-security-engineer-identity-and-access-management) — HackerOne · UK, USA, Netherlands · $180k–$220k/yr · [SOC/Sec-Eng]
+46. [Senior Security Architect (FedRAMP)](https://jobicy.com/jobs/170981-senior-security-architect-fedramp) — Fastly · USA · $181k–$217k/yr · [Sec-Arch]
+47. [Security Analyst – Governance, Risk, and Compliance](https://jobicy.com/jobs/167684-security-analyst-governance-risk-and-compliance) — LaunchDarkly · USA · $137k–$210k/yr · [SOC/Sec-Eng]
+48. [Senior Threat Intelligence Specialist II (Protective Security)](https://jobicy.com/jobs/172029-senior-threat-intelligence-specialist-ii-protective-security-2) — CoreWeave · USA · $157k–$210k/yr · [SOC/Sec-Eng]
+49. [Security Engineer (Product)](https://jobicy.com/jobs/169440-security-engineer-product) — Headway.co · USA · $182k–$204k/yr · [SOC/Sec-Eng]
+50. [Security Engineer](https://jobicy.com/jobs/153639-security-engineer-2) — Roboflow · USA, Europe · $165k–$200k/yr · [SOC/Sec-Eng]
+51. [SecOps Security Engineer (Staff-level, L6)](https://jobicy.com/jobs/152968-secops-security-engineer-staff-level-l6) — Synthesia · USA · $150k–$200k/yr · [SOC/Sec-Eng]
+52. [Senior Security Analyst, Security Risk Management](https://jobicy.com/jobs/167645-senior-security-analyst-security-risk-management) — Plaid · USA · $156k–$194k/yr · [SOC/Sec-Eng]
+53. [Senior Security Engineer, IT Security](https://jobicy.com/jobs/171618-senior-security-engineer-it-security) — Flex · USA · $130k–$190k/yr · [SOC/Sec-Eng]
+54. [Solution Engineer (Pre-Sales)](https://jobicy.com/jobs/152820-solution-engineer-pre-sales) — Zip · USA · $140k–$170k/yr · [Sales/Sys-Eng]
+55. [Staff Security Analyst – GRC](https://jobicy.com/jobs/158473-staff-security-analyst-grc) — Harness · USA · $150k–$164k/yr · [SOC/Sec-Eng]
+56. [Lead Security Systems Solutions Engineer](https://jobicy.com/jobs/161571-lead-security-systems-solutions-engineer) — Bogaard Group International · USA · $140k–$160k/yr · [Sales/Sys-Eng]
+57. [Senior Security Engineer](https://jobicy.com/jobs/162952-senior-security-engineer-5) — Vultr · USA · $120k–$150k/yr · [SOC/Sec-Eng]
+58. [Security Architect](https://jobicy.com/jobs/170908-security-architect-2) — Orion Innovation · USA · comp not posted · [Sec-Arch]  ⚠ comp not posted
+59. [Staff Security Engineer](https://jobicy.com/jobs/169114-staff-security-engineer-4) — Eight Sleep · USA · comp not posted · [SOC/Sec-Eng]  ⚠ comp not posted
+60. [Linux Cryptography and Security Engineer](https://jobicy.com/jobs/161678-linux-cryptography-and-security-engineer) — Canonical · Anywhere · comp not posted · [SOC/Sec-Eng]  ⚠ comp not posted
+61. [Solutions Engineer, Cyber Security](https://jobicy.com/jobs/165011-solutions-engineer-cyber-security-2) — DeleteMe · USA · comp not posted · [Sales/Sys-Eng]  ⚠ comp not posted
+62. [Government Security Operations Architect](https://jobicy.com/jobs/164932-government-security-operations-architect) — Geotab · USA · comp not posted · [SOC/Sec-Eng]  ⚠ comp not posted
+63. [Principal Sales Systems Engineer](https://jobicy.com/jobs/158041-principal-sales-systems-engineer) — Veeam Software · USA · $255k–$474k/yr · [Sales/Sys-Eng]
+64. [GSI Partner Sales Engineer – AMER](https://jobicy.com/jobs/171397-gsi-partner-sales-engineer-amer) — Chainguard · USA · $237k–$275k/yr · [Sales/Sys-Eng]
+65. [Staff Business Systems Engineer – Tax Technology](https://jobicy.com/jobs/172037-staff-business-systems-engineer-tax-technology-2) — CoreWeave · USA · $188k–$275k/yr · [Sales/Sys-Eng]
+66. [Senior Sales Engineer (SLED)](https://jobicy.com/jobs/161703-senior-sales-engineer-sled) — Horizon3.ai · USA · $240k–$270k/yr · [Sales/Sys-Eng]
+67. [Sales Engineer, Enterprise](https://jobicy.com/jobs/153337-sales-engineer-enterprise-2) — Socket · USA · $190k–$250k/yr · [Sales/Sys-Eng]
+68. [Senior Sales Engineer](https://jobicy.com/jobs/167953-senior-sales-engineer-12) — Forma.ai · USA · $200k–$250k/yr · [Sales/Sys-Eng]
+69. [Senior Field Engineer](https://jobicy.com/jobs/171444-senior-field-engineer) — Teleport · USA · $173k–$235k/yr · [Sales/Sys-Eng]
+70. [Solutions Engineer](https://jobicy.com/jobs/172133-solutions-engineer-10) — Neo4j · USA · $200k–$225k/yr · [Sales/Sys-Eng]
+71. [Sales Engineer, Commercial](https://jobicy.com/jobs/153342-sales-engineer-commercial) — Socket · USA · $165k–$220k/yr · [Sales/Sys-Eng]
+72. [Senior Security Sales Engineer](https://jobicy.com/jobs/165241-senior-security-sales-engineer) — Datadog · USA · $149k–$198k/yr · [Sales/Sys-Eng]
+73. [Senior Sales Engineer – Majors (West)](https://jobicy.com/jobs/163210-senior-sales-engineer-majors-west) — Datadog · USA · $149k–$198k/yr · [Sales/Sys-Eng]
+74. [Senior Sales Engineer – Majors (East)](https://jobicy.com/jobs/162354-senior-sales-engineer-majors-east) — Datadog · USA · $149k–$198k/yr · [Sales/Sys-Eng]
+75. [Senior Sales Engineer – Majors (Central)](https://jobicy.com/jobs/162175-senior-sales-engineer-majors-central) — Datadog · USA · $149k–$198k/yr · [Sales/Sys-Eng]
+76. [Senior Sales Engineer – FED](https://jobicy.com/jobs/162148-senior-sales-engineer-fed) — Datadog · USA · $149k–$198k/yr · [Sales/Sys-Eng]
+77. [Senior Sales Engineer – AI Accounts](https://jobicy.com/jobs/162145-senior-sales-engineer-ai-accounts) — Datadog · USA · $149k–$198k/yr · [Sales/Sys-Eng]
+78. [Senior Sales Engineer – Key Accounts](https://jobicy.com/jobs/162150-senior-sales-engineer-key-accounts) — Datadog · USA · $149k–$198k/yr · [Sales/Sys-Eng]
+79. [Insight Channel Sales Engineer](https://jobicy.com/jobs/171840-insight-channel-sales-engineer) — Commvault · USA · $93k–$185k/yr · [Sales/Sys-Eng]
+80. [Sales Engineer](https://jobicy.com/jobs/168638-sales-engineer-4) — Freshpaint · USA · $160k–$180k/yr · [Sales/Sys-Eng]
 
 ## 💭 Rico's notes
 *(open section)*
